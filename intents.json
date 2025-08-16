@@ -1,0 +1,185 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hey",
+                "Hello",
+                "Good day",
+                "Greetings",
+                "What's up",
+                "How are you"
+            ],
+            "responses": [
+                "Hello! How can I help you today?",
+                "Hi there! What can I do for you?",
+                "Greetings! How may I assist you?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you later",
+                "Goodbye",
+                "I'm leaving",
+                "Have a good day",
+                "cya"
+            ],
+            "responses": [
+                "Goodbye!",
+                "See you later!",
+                "Have a great day!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks",
+                "Thank you",
+                "That's helpful",
+                "Thanks for the help",
+                "I appreciate it"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Happy to help!",
+                "Anytime!",
+                "My pleasure!"
+            ]
+        },
+        {
+            "tag": "about",
+            "patterns": [
+                "Who are you",
+                "What are you",
+                "Tell me about yourself",
+                "What is your name"
+            ],
+            "responses": [
+                "I am JARVIS, your AI assistant.",
+                "I'm JARVIS, designed to help you with various tasks.",
+                "My name is JARVIS, I'm here to assist you."
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "Help",
+                "I need help",
+                "Can you help me",
+                "What can you do",
+                "How do you work"
+            ],
+            "responses": [
+                "I can help with various tasks like searching information, controlling your computer, and answering questions. Just tell me what you need!"
+            ]
+        },
+        {
+            "tag": "weather",
+            "patterns": [
+                "What's the weather",
+                "How's the weather today",
+                "Is it going to rain",
+                "Temperature today"
+            ],
+            "responses": [
+                "I can check the weather for you. Please specify a location."
+            ]
+        },
+        {
+            "tag": "joke",
+            "patterns": [
+                "Tell me a joke",
+                "Say something funny",
+                "Make me laugh",
+                "Do you know any jokes"
+            ],
+            "responses": [
+                "Why don't scientists trust atoms? Because they make up everything!",
+                "What do you call a fake noodle? An impasta!",
+                "Why did the scarecrow win an award? Because he was outstanding in his field!",
+                "I told my wife she was drawing her eyebrows too high. She looked surprised!"
+            ]
+        },
+        {
+            "tag": "time",
+            "patterns": [
+                "What time is it",
+                "What's the time",
+                "Tell me the time",
+                "Current time"
+            ],
+            "responses": [
+                "I can tell you the current time. It's {time}."
+            ]
+        },
+        {
+            "tag": "date",
+            "patterns": [
+                "What's today's date",
+                "What day is it",
+                "Tell me the date",
+                "Current date"
+            ],
+            "responses": [
+                "Today is {date}."
+            ]
+        },
+        {
+            "tag": "capabilities",
+            "patterns": [
+                "What can you do",
+                "List your features",
+                "What are your capabilities",
+                "How can you help me"
+            ],
+            "responses": [
+                "I can perform various tasks like searching the web, playing music, telling jokes, providing information, controlling your computer, and much more. Just ask!"
+            ]
+        },
+        {
+            "tag": "fallback",
+            "patterns": [],
+            "responses": [
+                "I'm not sure I understand. Could you rephrase that?",
+                "I don't have an answer for that yet.",
+                "I'm still learning about that topic."
+            ]
+        },
+        {
+            "tag": "cricket_info",
+            "patterns": [
+                "what is cricket",
+                "how do you play cricket",
+                "tell me about cricket",
+                "what is cricket",
+                "how do you play cricket",
+                "tell me about cricket",
+                "what is cricket",
+                "how do you play cricket",
+                "tell me about cricket",
+                "what is cricket",
+                "how do you play cricket",
+                "tell me about cricket"
+            ],
+            "responses": [
+                "Cricket is a bat-and-ball game played between two teams of eleven players.",
+                "Cricket is a bat-and-ball game played between two teams of eleven players.",
+                "Cricket is a bat-and-ball game played between two teams of eleven players.",
+                "Cricket is a bat-and-ball game played between two teams of eleven players."
+            ]
+        },
+        {
+            "tag": "world",
+            "patterns": [
+                "luck watch the word about",
+                "what said about living"
+            ],
+            "responses": [
+                "you should respond to them like world something that you might"
+            ]
+        }
+    ]
+}

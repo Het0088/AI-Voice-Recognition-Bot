@@ -1,0 +1,17 @@
+pyttsx3
+speech_recognition
+webbrowser
+wikipedia
+pyaudio
+googletrans==4.0.0-rc1
+PyPDF2
+beautifulsoup4
+pywhatkit
+pywikihow
+gtts
+pytube
+requests
+keyboard
+pyautogui
+PyQt5
+bs4 

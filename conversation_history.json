@@ -1,0 +1,142 @@
+[
+    {
+        "query": "Hello there",
+        "response": "I can help with various tasks like searching information, controlling your computer, and answering questions. Just tell me what you need!",
+        "timestamp": "2025-03-06 20:47:38"
+    },
+    {
+        "query": "What's your name?",
+        "response": "Hi there! What can I do for you?",
+        "timestamp": "2025-03-06 20:47:38"
+    },
+    {
+        "query": "Tell me a joke",
+        "response": "Why don't scientists trust atoms? Because they make up everything!",
+        "timestamp": "2025-03-06 20:47:38"
+    },
+    {
+        "query": "What time is it?",
+        "response": "Today is Thursday, March 06, 2025.",
+        "timestamp": "2025-03-06 20:47:38"
+    },
+    {
+        "query": "What can you do?",
+        "response": "I can check the weather for you. Please specify a location.",
+        "timestamp": "2025-03-06 20:47:38"
+    },
+    {
+        "query": "i am feeling low",
+        "response": "I can help with various tasks like searching information, controlling your computer, and answering questions. Just tell me what you need!",
+        "timestamp": "2025-03-06 22:55:53"
+    },
+    {
+        "query": "i am really feeling stressed out and depressed",
+        "response": "I can help with various tasks like searching information, controlling your computer, and answering questions. Just tell me what you need!",
+        "timestamp": "2025-03-06 22:56:14"
+    },
+    {
+        "query": "i don't know",
+        "response": "What do you call a fake noodle? An impasta!",
+        "timestamp": "2025-03-06 22:56:34"
+    },
+    {
+        "query": "i don't know what does it say",
+        "response": "What do you call a fake noodle? An impasta!",
+        "timestamp": "2025-03-06 22:56:46"
+    },
+    {
+        "query": "i don't know",
+        "response": "Why don't scientists trust atoms? Because they make up everything!",
+        "timestamp": "2025-03-06 22:56:54"
+    },
+    {
+        "query": "Hello there",
+        "response": "I can help with various tasks like searching information, controlling your computer, and answering questions. Just tell me what you need!",
+        "intent": "help",
+        "timestamp": "2025-03-06 23:02:34"
+    },
+    {
+        "query": "What's your name?",
+        "response": "Greetings! How may I assist you?",
+        "intent": "greeting",
+        "timestamp": "2025-03-06 23:02:34"
+    },
+    {
+        "query": "Tell me a joke",
+        "response": "I told my wife she was drawing her eyebrows too high. She looked surprised!",
+        "intent": "joke",
+        "timestamp": "2025-03-06 23:02:34"
+    },
+    {
+        "query": "What time is it?",
+        "response": "Today is Thursday, March 06, 2025.",
+        "intent": "date",
+        "timestamp": "2025-03-06 23:02:34"
+    },
+    {
+        "query": "What can you do?",
+        "response": "I can check the weather for you. Please specify a location.",
+        "intent": "weather",
+        "timestamp": "2025-03-06 23:02:34"
+    },
+    {
+        "query": "Hello there",
+        "response": "Hello! How can I help you today?",
+        "intent": "greeting",
+        "timestamp": "2025-03-06 23:08:21"
+    },
+    {
+        "query": "What's your name?",
+        "response": "Greetings! How may I assist you?",
+        "intent": "greeting",
+        "timestamp": "2025-03-06 23:08:21"
+    },
+    {
+        "query": "Tell me a joke",
+        "response": "Why did the scarecrow win an award? Because he was outstanding in his field!",
+        "intent": "joke",
+        "timestamp": "2025-03-06 23:08:21"
+    },
+    {
+        "query": "What time is it?",
+        "response": "I can tell you the current time. It's 23:08.",
+        "intent": "time",
+        "timestamp": "2025-03-06 23:08:21"
+    },
+    {
+        "query": "What can you do?",
+        "response": "I can help with various tasks like searching information, controlling your computer, and answering questions. Just tell me what you need!",
+        "intent": "help",
+        "timestamp": "2025-03-06 23:08:21"
+    },
+    {
+        "query": "what's light",
+        "response": "Hello! How can I help you today?",
+        "intent": "greeting",
+        "timestamp": "2025-03-06 23:18:29"
+    },
+    {
+        "query": "what is the momentum",
+        "response": "I am JARVIS, your AI assistant.",
+        "intent": "about",
+        "timestamp": "2025-03-06 23:18:38"
+    },
+    {
+        "query": "what is momentum",
+        "response": "I'm JARVIS, designed to help you with various tasks.",
+        "intent": "about",
+        "timestamp": "2025-03-06 23:18:45"
+    },
+    {
+        "query": "what's the",
+        "response": "I can tell you the current time. It's 23:18.",
+        "intent": "time",
+        "timestamp": "2025-03-06 23:18:53"
+    },
+    {
+        "query": "noodles for",
+        "response": "I'm still learning about that topic.",
+        "intent": "fallback",
+        "timestamp": "2025-03-06 23:19:03"
+    }
+]
